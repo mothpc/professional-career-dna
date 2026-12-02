@@ -2,9 +2,15 @@
 
 An open-source, AI-assisted career intelligence skill collection for discovering professional identity, exploring career opportunities, and planning development through conversation and evidence.
 
-**Status:** Product discovery completed; documentation foundation under review. No installable skills or renderer are released yet.
+**Status:** Early access conversation pilot; not the validated v0.1.0 release.
 
-The planned v0.1.0 release includes career-discovery, professional-dna, career-positioning, career-growth and career-report. Career reflection follows in v0.2.0.
+## Try it now — no installation required
+
+Open [START-HERE.md](START-HERE.md), copy its full text into a new chat with your preferred AI, and answer the questions in your preferred language. You can also attach the file and ask the AI to follow it. No coding, report or workspace required. Anonymize personal and employer information. See the [pilot guide](docs/early-access.md) for limitations and feedback.
+
+The four early access conversation skills are [career-discovery](skills/career-discovery/SKILL.md), [professional-dna](skills/professional-dna/SKILL.md), [career-positioning](skills/career-positioning/SKILL.md) and [career-growth](skills/career-growth/SKILL.md). Native installation and cross-model compatibility are not yet tested.
+
+The planned v0.1.0 release includes those four skills and career-report. Career reflection follows in v0.2.0.
 
 ## Principles
 
